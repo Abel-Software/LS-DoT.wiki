@@ -1,0 +1,2 @@
+# Los Santos Department of Transportation - Customization
+As of now, the only features of the mod that can be customized is the key to open the menu. We aim to have more customization features in the near future! You can customize the key to the open the menu by editing the INI file.
